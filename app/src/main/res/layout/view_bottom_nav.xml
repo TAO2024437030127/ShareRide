@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomNav"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/nav_background">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp">
+
+        <LinearLayout
+            android:id="@+id/navHome"
+            style="@style/NavItem">
+
+            <ImageView
+                android:id="@+id/navHomeIcon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:tint="@color/nav_inactive"
+                android:src="@drawable/ic_nav_home"
+                android:contentDescription="@string/cd_empty" />
+
+            <TextView
+                android:id="@+id/navHomeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/nav_home"
+                android:textSize="11sp"
+                android:textColor="@color/nav_inactive" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navRide"
+            style="@style/NavItem">
+
+            <ImageView
+                android:id="@+id/navRideIcon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:tint="@color/nav_inactive"
+                android:src="@drawable/ic_nav_list"
+                android:contentDescription="@string/cd_empty" />
+
+            <TextView
+                android:id="@+id/navRideText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/nav_ride"
+                android:textSize="11sp"
+                android:textColor="@color/nav_inactive" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navPublish"
+            style="@style/NavItem">
+
+            <ImageView
+                android:id="@+id/navPublishIcon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:tint="@color/nav_inactive"
+                android:src="@drawable/ic_nav_add"
+                android:contentDescription="@string/cd_empty" />
+
+            <TextView
+                android:id="@+id/navPublishText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/nav_publish"
+                android:textSize="11sp"
+                android:textColor="@color/nav_inactive" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navRecord"
+            style="@style/NavItem">
+
+            <ImageView
+                android:id="@+id/navRecordIcon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:tint="@color/nav_inactive"
+                android:src="@drawable/ic_nav_record"
+                android:contentDescription="@string/cd_empty" />
+
+            <TextView
+                android:id="@+id/navRecordText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/nav_record"
+                android:textSize="11sp"
+                android:textColor="@color/nav_inactive" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navProfile"
+            style="@style/NavItem">
+
+            <ImageView
+                android:id="@+id/navProfileIcon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:tint="@color/nav_inactive"
+                android:src="@drawable/ic_nav_person"
+                android:contentDescription="@string/cd_empty" />
+
+            <TextView
+                android:id="@+id/navProfileText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/nav_profile"
+                android:textSize="11sp"
+                android:textColor="@color/nav_inactive" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

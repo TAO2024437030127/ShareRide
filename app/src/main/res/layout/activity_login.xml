@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_header"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="34dp"
+        android:paddingBottom="30dp">
+
+        <ImageView
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:background="@drawable/bg_logo_badge"
+            android:contentDescription="@string/cd_dgut_logo"
+            android:padding="7dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dgut_logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/app_name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/app_slogan"
+            android:textSize="13sp"
+            android:textColor="@color/header_subtitle" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="8dp"
+                android:contentDescription="@string/cd_college_logo"
+                android:scaleType="fitCenter"
+                android:src="@drawable/college_logo" />
+
+            <LinearLayout
+                android:layout_marginTop="16dp"
+                android:padding="20dp"
+                style="@style/CardBox">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/login_title"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/login_subtitle"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary" />
+
+                <EditText
+                    android:id="@+id/usernameInput"
+                    android:hint="@string/hint_username"
+                    android:inputType="text"
+                    style="@style/InputField" />
+
+                <EditText
+                    android:id="@+id/passwordInput"
+                    android:hint="@string/hint_password"
+                    android:inputType="textPassword"
+                    style="@style/InputField" />
+
+                <Button
+                    android:id="@+id/loginButton"
+                    android:drawableStart="@drawable/ic_login"
+                    android:drawablePadding="8dp"
+                    android:text="@string/btn_login"
+                    style="@style/BtnPrimary" />
+
+                <TextView
+                    android:id="@+id/registerLink"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center"
+                    android:paddingTop="6dp"
+                    android:paddingBottom="4dp"
+                    android:text="@string/go_register"
+                    android:textSize="13sp"
+                    android:textColor="@color/primary" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

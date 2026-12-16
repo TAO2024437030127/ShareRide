@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <include layout="@layout/view_header" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:padding="20dp"
+                style="@style/CardBox">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/register_title"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/register_tip"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_secondary" />
+
+                <EditText
+                    android:id="@+id/nameInput"
+                    android:hint="@string/hint_name"
+                    android:inputType="text"
+                    style="@style/InputField" />
+
+                <EditText
+                    android:id="@+id/studentIdInput"
+                    android:hint="@string/hint_student_id"
+                    android:inputType="number"
+                    android:maxLength="13"
+                    style="@style/InputField" />
+
+                <EditText
+                    android:id="@+id/phoneInput"
+                    android:hint="@string/hint_phone"
+                    android:inputType="phone"
+                    android:maxLength="11"
+                    style="@style/InputField" />
+
+                <EditText
+                    android:id="@+id/usernameInput"
+                    android:hint="@string/hint_username"
+                    android:inputType="text"
+                    style="@style/InputField" />
+
+                <EditText
+                    android:id="@+id/passwordInput"
+                    android:hint="@string/hint_password"
+                    android:inputType="textPassword"
+                    style="@style/InputField" />
+
+                <EditText
+                    android:id="@+id/confirmInput"
+                    android:hint="@string/hint_password_confirm"
+                    android:inputType="textPassword"
+                    style="@style/InputField" />
+
+                <Button
+                    android:id="@+id/registerButton"
+                    android:drawableStart="@drawable/ic_person_add"
+                    android:drawablePadding="8dp"
+                    android:text="@string/btn_register"
+                    style="@style/BtnPrimary" />
+
+                <TextView
+                    android:id="@+id/loginLink"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center"
+                    android:paddingTop="6dp"
+                    android:paddingBottom="4dp"
+                    android:text="@string/go_login"
+                    android:textSize="13sp"
+                    android:textColor="@color/primary" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

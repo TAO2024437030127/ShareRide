@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#008A45</color>
+    <color name="primary_dark">#006B38</color>
+    <color name="primary_light">#E2F3E9</color>
+    <color name="success">#22A35A</color>
+    <color name="success_light">#E7F7EE</color>
+    <color name="warning">#F08C00</color>
+    <color name="warning_light">#FFF6E5</color>
+    <color name="danger">#E03131</color>
+    <color name="danger_light">#FDECEC</color>
+    <color name="muted">#8892A6</color>
+    <color name="muted_light">#F0F2F7</color>
+    <color name="text_primary">#1B2434</color>
+    <color name="text_secondary">#5F6B7F</color>
+    <color name="text_hint">#A3ADBE</color>
+    <color name="background">#F3F8F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_stroke">#DCE9E1</color>
+    <color name="divider">#E2ECE6</color>
+    <color name="nav_inactive">#82978B</color>
+    <color name="header_subtitle">#D7F2E2</color>
+    <color name="campus_overlay">#73002716</color>
+    <color name="nav_background">#F8FCF9</color>
+</resources>
